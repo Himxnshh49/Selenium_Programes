@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="DataDerivenFramework.ReadExcelDataINDerivern"/>
+      <class name="DataDerivenFramework.ReadProperties"/>
+      <class name="DataProviderAnotation.DataProviderAno"/>
+      <class name="Selenium.com.crm.SeleniumE6.ComboOfDataDerivenAndDATAProvider.DataDerivenAndDataprovider"/>
+      <class name="Selenium.com.crm.SeleniumE6.ComboOfDataDerivenAndDATAProvider.CombOfDDTAndDataProvider"/>
+      <class name="Selenium.com.crm.SeleniumE6.TestAnnotation"/>
+      <class name="Selenium.com.crm.SeleniumE6.DependenciesOnClass"/>
+      <class name="Selenium.com.crm.SeleniumE6.PriorityClass"/>
+      <class name="DataDerivenFramework.ResalTimeProperties"/>
+      <class name="Selenium.com.crm.SeleniumE6.EnableClass"/>
+      <class name="Selenium.com.crm.SeleniumE6.AppTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
